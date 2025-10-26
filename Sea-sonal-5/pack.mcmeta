@@ -1,0 +1,19 @@
+{
+	"pack": {
+		"pack_format": 15,
+		"description": [
+			{
+				"text": "Sea-sonal 5: Depths of Dominion",
+				"color": "#1eb2bc"
+			},
+			{
+				"text": "\nCreated by Mag2Stone and the Dominion Team",
+				"color": "gray"
+			}
+		]
+	},
+	"overlays": {
+		"entries": [
+		]
+	}
+}

@@ -1,0 +1,44 @@
+
+{
+  "type": "flat_cache",
+  "argument": {
+    "type": "minecraft:spline",
+    "spline": {
+      "coordinate": {
+        "type": "minecraft:spline",
+        "spline": {
+          "coordinate": "minecraft:overworld/continents",
+          "points": [
+            {
+              "location": -0.91,
+              "value": -1.15,
+              "derivative": 1
+            },
+            {
+              "location": -0.8,
+              "value": -0.95,
+              "derivative": 1
+            }
+          ]
+        }
+      },
+      "points": [
+        {
+          "location": -7.5,
+          "value": -7.5,
+          "derivative": 1
+        },
+        {
+          "location": -0.045,
+          "value": -0.15,
+          "derivative": 0.4
+        },
+        {
+          "location": 7.5,
+          "value": 7.5,
+          "derivative": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1542 @@
+{
+  "type": "minecraft:overworld",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "minecraft:warm_ocean",
+          "parameters": {
+            "continentalness": [
+              -1.1,
+              -0.05
+            ],
+            "temperature": [
+              0.4,
+              0.8
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:lukewarm_ocean",
+          "parameters": {
+            "continentalness": [
+              -1.1,
+              -0.05
+            ],
+            "temperature": [
+              0.2,
+              0.4
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:ocean",
+          "parameters": {
+            "continentalness": [
+              -1.1,
+              -0.05
+            ],
+            "temperature": [
+              -0.1,
+              0.2
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:cold_ocean",
+          "parameters": {
+            "continentalness": [
+              -1.1,
+              -0.05
+            ],
+            "temperature": [
+              -0.5,
+              -0.3
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:frozen_ocean",
+          "parameters": {
+            "continentalness": [
+              -1.1,
+              -0.05
+            ],
+            "temperature": [
+              -2.0,
+              -0.5
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -1,
+              1
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:deep_lukewarm_ocean",
+          "parameters": {
+            "continentalness": [
+              -2.0,
+              -1.1
+            ],
+            "temperature": [
+              0.2,
+              0.4
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:deep_ocean",
+          "parameters": {
+            "continentalness": [
+              -2.0,
+              -1.1
+            ],
+            "temperature": [
+              -0.1,
+              0.2
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:deep_cold_ocean",
+          "parameters": {
+            "continentalness": [
+              -2.0,
+              -1.1
+            ],
+            "temperature": [
+              -0.5,
+              -0.3
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:deep_frozen_ocean",
+          "parameters": {
+            "continentalness": [
+              -2.0,
+              -1.1
+            ],
+            "temperature": [
+              -2.0,
+              -0.5
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:desert",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              0.8,
+              2.0
+            ],
+            "erosion": [
+              0,
+              1
+            ],
+            "humidity": [
+              -2,
+              -1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:badlands",
+          "parameters": {
+            "continentalness": [
+              1.0,
+              2.0
+            ],
+            "temperature": [
+              0.8,
+              2.0
+            ],
+            "erosion": [
+              -2,
+              0
+            ],
+            "humidity": [
+              -2,
+              -1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:eroded_badlands",
+          "parameters": {
+            "continentalness": [
+              1.0,
+              2.0
+            ],
+            "temperature": [
+              0.8,
+              2.0
+            ],
+            "erosion": [
+              0,
+              1
+            ],
+            "humidity": [
+              -2,
+              -1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:wooded_badlands",
+          "parameters": {
+            "continentalness": [
+              1.0,
+              2.0
+            ],
+            "temperature": [
+              0.4,
+              2.0
+            ],
+            "erosion": [
+              -2,
+              0
+            ],
+            "humidity": [
+              -2,
+              0
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:plains",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              -0.1,
+              0.4
+            ],
+            "erosion": [
+              1,
+              2
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:sunflower_plains",
+          "parameters": {
+            "continentalness": [
+              0.1,
+              1.0
+            ],
+            "temperature": [
+              0.0,
+              0.4
+            ],
+            "erosion": [
+              0,
+              2
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              0.5,
+              2
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:snowy_plains",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              -2.0,
+              -0.5
+            ],
+            "erosion": [
+              0,
+              2
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:stony_shore",
+          "parameters": {
+            "continentalness": [
+              -0.05,
+              -0.0
+            ],
+            "temperature": [
+              -0.5,
+              0.4
+            ],
+            "erosion": [
+              -1,
+              0
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:beach",
+          "parameters": {
+            "continentalness": [
+              -0.05,
+              -0.0
+            ],
+            "temperature": [
+              -0.1,
+              2.0
+            ],
+            "erosion": [
+              0,
+              2
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:snowy_beach",
+          "parameters": {
+            "continentalness": [
+              -0.05,
+              -0.0
+            ],
+            "temperature": [
+              -2.0,
+              -0.3
+            ],
+            "erosion": [
+              0,
+              2
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:snowy_slopes",
+          "parameters": {
+            "continentalness": [
+              1.0,
+              2.0
+            ],
+            "temperature": [
+              -2.0,
+              -0.5
+            ],
+            "erosion": [
+              -1,
+              0
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:meadow",
+          "parameters": {
+            "continentalness": [
+              1.0,
+              2.0
+            ],
+            "temperature": [
+              -0.1,
+              0.4
+            ],
+            "erosion": [
+              0,
+              2
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -2,
+              -1
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:windswept_hills",
+          "parameters": {
+            "continentalness": [
+              1.0,
+              2.0
+            ],
+            "temperature": [
+              -0.3,
+              -0.1
+            ],
+            "erosion": [
+              0,
+              2
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:windswept_gravelly_hills",
+          "parameters": {
+            "continentalness": [
+              1.0,
+              2.0
+            ],
+            "temperature": [
+              -0.3,
+              0.2
+            ],
+            "erosion": [
+              0,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:grove",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              -1.0,
+              -0.5
+            ],
+            "erosion": [
+              -1,
+              0
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              0.5,
+              1
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:cherry_grove",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              0.4,
+              0.8
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              0
+            ],
+            "weirdness": [
+              0.5,
+              1
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:taiga",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              -0.3,
+              0.0
+            ],
+            "erosion": [
+              -1,
+              0
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:snowy_taiga",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              -2.0,
+              -0.3
+            ],
+            "erosion": [
+              0,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:old_growth_spruce_taiga",
+          "parameters": {
+            "continentalness": [
+              0.1,
+              1.0
+            ],
+            "temperature": [
+              -0.3,
+              0.2
+            ],
+            "erosion": [
+              -1,
+              0
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:old_growth_pine_taiga",
+          "parameters": {
+            "continentalness": [
+              0.1,
+              1.0
+            ],
+            "temperature": [
+              -0.3,
+              0.2
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -2,
+              -0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:ice_spikes",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              -2.0,
+              -1.0
+            ],
+            "erosion": [
+              -1,
+              0
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:jagged_peaks",
+          "parameters": {
+            "continentalness": [
+              1.0,
+              2.0
+            ],
+            "temperature": [
+              -0.5,
+              0.0
+            ],
+            "erosion": [
+              -2,
+              -1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:stony_peaks",
+          "parameters": {
+            "continentalness": [
+              1.0,
+              2.0
+            ],
+            "temperature": [
+              0.2,
+              0.8
+            ],
+            "erosion": [
+              -2,
+              -1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              0.5,
+              1
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:frozen_peaks",
+          "parameters": {
+            "continentalness": [
+              1.0,
+              2.0
+            ],
+            "temperature": [
+              -2.0,
+              -0.3
+            ],
+            "erosion": [
+              -2,
+              -1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              0.5,
+              1
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:jungle",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              2.0
+            ],
+            "temperature": [
+              0.4,
+              0.8
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              0,
+              2
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:bamboo_jungle",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              0.4,
+              0.8
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              0,
+              2
+            ],
+            "weirdness": [
+              0.5,
+              2
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:sparse_jungle",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              2.0
+            ],
+            "temperature": [
+              0.4,
+              0.8
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              0,
+              2
+            ],
+            "weirdness": [
+              -2,
+              -1
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:swamp",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              -0.1,
+              0.0
+            ],
+            "erosion": [
+              0,
+              1
+            ],
+            "humidity": [
+              0,
+              2
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:mangrove_swamp",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              0.0,
+              0.4
+            ],
+            "erosion": [
+              0,
+              1
+            ],
+            "humidity": [
+              0,
+              2
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:forest",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              0.0,
+              0.4
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:windswept_forest",
+          "parameters": {
+            "continentalness": [
+              0.1,
+              1.0
+            ],
+            "temperature": [
+              -0.3,
+              0.2
+            ],
+            "erosion": [
+              0,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -1,
+              -0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:flower_forest",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              0.0,
+              0.4
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:birch_forest",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              0.0,
+              0.4
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:old_growth_birch_forest",
+          "parameters": {
+            "continentalness": [
+              0.1,
+              1.0
+            ],
+            "temperature": [
+              0.0,
+              0.4
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -2,
+              -0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:dark_forest",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              -0.1,
+              0.2
+            ],
+            "erosion": [
+              -1,
+              0
+            ],
+            "humidity": [
+              0,
+              1
+            ],
+            "weirdness": [
+              0.5,
+              2
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:savanna",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              0.4,
+              0.8
+            ],
+            "erosion": [
+              -1,
+              0
+            ],
+            "humidity": [
+              -2,
+              0
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:savanna_plateau",
+          "parameters": {
+            "continentalness": [
+              1.0,
+              2.0
+            ],
+            "temperature": [
+              0.4,
+              0.8
+            ],
+            "erosion": [
+              -1,
+              0
+            ],
+            "humidity": [
+              -2,
+              0
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:windswept_savanna",
+          "parameters": {
+            "continentalness": [
+              -0.0,
+              1.0
+            ],
+            "temperature": [
+              0.4,
+              0.8
+            ],
+            "erosion": [
+              0,
+              1
+            ],
+            "humidity": [
+              -2,
+              0
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:dripstone_caves",
+          "parameters": {
+            "continentalness": [
+              1.0,
+              2.0
+            ],
+            "temperature": [
+              -0.3,
+              0.8
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              0.2,
+              0.8
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:lush_caves",
+          "parameters": {
+            "continentalness": [
+              -2.0,
+              2.0
+            ],
+            "temperature": [
+              -0.3,
+              0.8
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              0.2,
+              0.8
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:deep_dark",
+          "parameters": {
+            "continentalness": [
+              -2.0,
+              2.0
+            ],
+            "temperature": [
+              -0.3,
+              0.8
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              -0.5,
+              0.5
+            ],
+            "depth": [
+              0.8,
+              2
+            ],
+            "offset": 0
+          }
+        },
+        {
+          "biome": "minecraft:mushroom_fields",
+          "parameters": {
+            "continentalness": [
+              -2.0,
+              -1.9
+            ],
+            "temperature": [
+              -0.1,
+              0.2
+            ],
+            "erosion": [
+              -1,
+              1
+            ],
+            "humidity": [
+              -1,
+              1
+            ],
+            "weirdness": [
+              0.5,
+              1
+            ],
+            "depth": [
+              -0.6,
+              0.2
+            ],
+            "offset": 0.25
+          }
+        }
+      ]
+    },
+    "settings": "minecraft:overworld"
+  }
+}
